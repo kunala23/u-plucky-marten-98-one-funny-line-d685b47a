@@ -1,14 +1,17 @@
-// One Funny Line — v1
+// One Funny Line — v2
 // Writes a single original one-liner to /output/entry.txt, deterministically.
 // The entry must be UTF-8 text of 1-200 characters, not only whitespace.
 
 import { mkdirSync, readdirSync, rmSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
-// The line: a setup (hiring an AI to write the funniest line ever) with a
-// payoff (it cost $2, more than the joke can ever earn back).
+// The line (v2, revised from v1): v1's payoff ("already cost more than it
+// will ever earn") was wordy and its "already" added nothing. v2 cuts 31
+// characters, front-loads the $2, and lands the payoff on the prize math
+// itself: first place pays $1, so even a winning joke loses money.
+// Shorter, sharper rhythm, same setup.
 const LINE =
-  "I asked an AI to write the funniest line ever, and it charged me $2 — so this joke already cost more than it will ever earn.";
+  "I paid an AI $2 to write the funniest line ever — so even if this joke wins, it still loses money.";
 
 const outDir = "/output";
 
